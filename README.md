@@ -2,11 +2,9 @@
 
 <img src="./Mist-Shrouded%20Samurai%20in%20Motion.png" width="100%" alt="Golden samurai profile banner">
 
-# Krishna Rawat
+<img src="./assets/golden-name.svg" width="100%" alt="Krishna Rawat — DevOps and Cloud Infrastructure Engineer">
 
-**DevOps & Cloud Infrastructure Engineer**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=C9A66B&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=DevOps+Engineer;Azure+Cloud+Infrastructure;Terraform+%7C+CI%2FCD;Docker+%7C+Kubernetes" alt="Animated technical roles">
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&amp;size=24&amp;duration=2800&amp;pause=900&amp;color=A47732&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=DevOps+Engineer;Azure+Cloud+Infrastructure;Terraform+%7C+CI%2FCD;Docker+%7C+Kubernetes" alt="Animated technical roles">
 
 *The way of the engineer — discipline, precision, mastery.*
 
@@ -14,7 +12,7 @@
 
 </div>
 
-## 01 / Identity — About Me
+## <img src="./assets/golden-section-1.svg" width="100%" alt="About me">
 
 ```yaml
 engineer:
@@ -30,7 +28,7 @@ engineer:
   learning: [Docker, Kubernetes, GitOps, AWS]
 ```
 
-## 02 / Arsenal — Technical Skills
+## <img src="./assets/golden-section-2.svg" width="100%" alt="Technical skills">
 
 <div align="center">
 
@@ -47,7 +45,7 @@ engineer:
 | `/observability` | Azure Monitor · Log Analytics |
 | `/labs` | Docker · Kubernetes · AWS · Trivy (foundational) |
 
-## 03 / Strategy — Cloud Delivery
+## <img src="./assets/golden-section-3.svg" width="100%" alt="Cloud delivery">
 
 <img src="./assets/pipeline-motion.svg" width="100%" alt="Animated illustrative CI/CD pipeline">
 
@@ -83,7 +81,7 @@ engineer:
 
 <sub>Illustrative infrastructure delivery architecture, not a live deployment status.</sub>
 
-## 04 / Chronicle — Experience
+## <img src="./assets/golden-section-4.svg" width="100%" alt="Experience">
 
 **Associate DevOps Engineer** · Team Computers Pvt. Ltd.  
 `2024-11 → 2026-04`
@@ -93,7 +91,7 @@ engineer:
 - Worked with Landing Zones, remote state and infrastructure security validation.
 - Best Innovation Award — Terraform, Terratest and Azure DevOps automation framework.
 
-## 05 / Missions — Projects
+## <img src="./assets/golden-section-5.svg" width="100%" alt="Selected projects">
 
 | Repository | Purpose |
 | :--- | :--- |
@@ -105,7 +103,7 @@ engineer:
 | [`kubernetes_configure`](https://github.com/kriish2002/kubernetes_configure) | Kubernetes Ingress and AGIC |
 | [`AI-Job-Agent`](https://github.com/kriish2002/AI-Job-Agent) | Python AI automation |
 
-## 06 / Training — Learning
+## <img src="./assets/golden-section-6.svg" width="100%" alt="Learning journey">
 
 ```text
 [LEARNING] Docker      : images, containers, networking, deployment
@@ -115,7 +113,7 @@ engineer:
 
 [Docker Lab](https://github.com/kriish2002/Docker_lab) · [Kubernetes Lab](https://github.com/kriish2002/kubernetes_K8S_Lab)
 
-## 07 / Activity — GitHub Contributions
+## <img src="./assets/golden-section-7.svg" width="100%" alt="GitHub activity">
 
 <div align="center">
 
@@ -126,11 +124,11 @@ engineer:
 
 </div>
 
-## 08 / Foundation — Education
+## <img src="./assets/golden-section-8.svg" width="100%" alt="Education">
 
 B.Tech — Computer Science & Engineering · Dr. A.P.J. Abdul Kalam Technical University · 2020–2024
 
-## 09 / Alliance — Connect
+## <img src="./assets/golden-section-9.svg" width="100%" alt="Connect">
 
 [Portfolio](https://kriish2002.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/krishan-k-rawat/)
 
