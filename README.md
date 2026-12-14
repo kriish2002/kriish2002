@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./wallpaper.jpeg" width="340" alt="WHY NOT ME — monochrome anime artwork">
+<img src="./wallaper1.jpeg" width="100%" alt="Profile theme artwork">
 
 # Krishna Rawat
 
