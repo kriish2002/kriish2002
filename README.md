@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./samurai-github-banner.png" width="100%" alt="Golden samurai profile banner">
+<img src="./Mist-Shrouded%20Samurai%20in%20Motion.png" width="100%" alt="Golden samurai profile banner">
 
 # Krishna Rawat
 
