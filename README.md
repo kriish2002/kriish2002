@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="./Rain-Swept%20Forward%20Dive%20Animation.gif" width="100%" alt="Rain animated profile banner">
+<img src="./samurai-github-banner.png" width="100%" alt="Golden samurai profile banner">
 
 # Krishna Rawat
 
 **DevOps & Cloud Infrastructure Engineer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=AAAAAA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=DevOps+Engineer;Azure+Cloud+Infrastructure;Terraform+%7C+CI%2FCD;Docker+%7C+Kubernetes" alt="Animated technical roles">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=C9A66B&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=DevOps+Engineer;Azure+Cloud+Infrastructure;Terraform+%7C+CI%2FCD;Docker+%7C+Kubernetes" alt="Animated technical roles">
 
-*Discipline. Automation. Reliability.*
+*The way of the engineer — discipline, precision, mastery.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=ffffff)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/krishan-k-rawat/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-17130e?style=for-the-badge&logo=googlechrome&logoColor=d4af67)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-17130e?style=for-the-badge&logo=linkedin&logoColor=d4af67)](https://www.linkedin.com/in/krishan-k-rawat/)
 
 </div>
 
@@ -119,10 +119,10 @@ engineer:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=000000&amp;color=ffffff&amp;line=888888&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=17130e&amp;color=d4af67&amp;line=b38a48&amp;point=f5e2b8&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ffffff&amp;icon_color=ffffff" width="48%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ffffff" width="40%" alt="Repository language statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=d4af67&amp;icon_color=d4af67" width="48%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=d4af67" width="40%" alt="Repository language statistics">
 
 </div>
 
@@ -136,7 +136,7 @@ B.Tech — Computer Science & Engineering · Dr. A.P.J. Abdul Kalam Technical Un
 
 <div align="center">
 
-**WHY NOT ME? · PRECISION / AUTOMATION / RELIABILITY**
+**THE WAY OF THE SAMURAI · DISCIPLINE / PRECISION / MASTERY**
 
 *Automate. Secure. Deploy. Repeat.*
 
