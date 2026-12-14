@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./wallaper1.jpeg" width="100%" alt="Profile theme artwork">
+<img src="./Rain-Swept%20Forward%20Dive%20Animation.gif" width="100%" alt="Rain animated profile banner">
 
 # Krishna Rawat
 
