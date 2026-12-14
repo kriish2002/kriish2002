@@ -1,98 +1,131 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Krishna Rawat — DevOps and Cloud Infrastructure Engineer">
+<img src="./assets/terminal.svg" width="100%" alt="Terminal introduction: Krishna Rawat, DevOps and Cloud Infrastructure Engineer">
 
-[![Portfolio](https://img.shields.io/badge/VIEW_PORTFOLIO-d5ad62?style=for-the-badge&logo=googlechrome&logoColor=080b10)](https://kriish2002.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-10151d?style=for-the-badge&logo=linkedin&logoColor=d5ad62)](https://www.linkedin.com/in/krishan-k-rawat/)
-
-<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=17&pause=1200&color=D5AD62&center=true&vCenter=true&width=600&lines=Infrastructure+as+Code;Azure+DevOps+%7C+Terraform;Cloud+Automation+%7C+DevSecOps" alt="Cloud engineering focus">
+[![Portfolio](https://img.shields.io/badge/~/portfolio-0d1117?style=for-the-badge&logo=gnubash&logoColor=6ee7a0)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=6ee7a0)](https://www.linkedin.com/in/krishan-k-rawat/)
 
 </div>
 
-## 01 / About
+### `01` · $ cat engineer.yaml
 
-I build repeatable cloud infrastructure and automated delivery workflows with Microsoft Azure, Terraform and Azure DevOps. My focus is reusable infrastructure modules, secure CI/CD and reliable deployments.
+```yaml
+engineer:
+  name: Krishna Rawat
+  role: DevOps & Cloud Infrastructure Engineer
+  experience: 1.5+ years
+  location: India
+  focus:
+    - Infrastructure as Code
+    - Cloud networking and security
+    - Automated CI/CD workflows
+  primary_stack: [Azure, Terraform, Azure DevOps]
+  learning: [Docker, Kubernetes, GitOps, AWS]
+```
 
-| Professional experience | Primary cloud | Infrastructure as Code | Delivery |
-| :---: | :---: | :---: | :---: |
-| **1.5+ years** | **Azure** | **Terraform** | **CI/CD** |
+### `02` · $ ls -la /opt/toolkit
 
-## 02 / Technical toolkit
+<div align="center">
 
-**Cloud & Infrastructure**
+<img src="https://skillicons.dev/icons?i=azure,terraform,git,github,githubactions,linux,bash,python,docker,kubernetes,aws&theme=dark&perline=11" alt="Azure, Terraform, Git, GitHub, GitHub Actions, Linux, Bash, Python, Docker, Kubernetes, AWS">
 
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-10151d?style=for-the-badge&logo=microsoftazure&logoColor=d5ad62) ![Terraform](https://img.shields.io/badge/Terraform-10151d?style=for-the-badge&logo=terraform&logoColor=d5ad62) ![AWS fundamentals](https://img.shields.io/badge/AWS%20fundamentals-10151d?style=for-the-badge&logo=amazonwebservices&logoColor=d5ad62)
+</div>
 
-**Automation & Delivery**
+| Directory | Tools & capabilities |
+| :--- | :--- |
+| `/cloud` | Azure · VNet · NSG · VM · Storage · RBAC |
+| `/iac` | Terraform · Modules · Remote state · Environment configs |
+| `/cicd` | Azure DevOps · YAML · GitHub Actions · Git |
+| `/security` | TFLint · tfsec · TruffleHog · Terratest |
+| `/observability` | Azure Monitor · Log Analytics |
+| `/labs` | Docker · Kubernetes · AWS · Trivy (foundational) |
 
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-10151d?style=for-the-badge&logo=azuredevops&logoColor=d5ad62) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-10151d?style=for-the-badge&logo=githubactions&logoColor=d5ad62) ![Git](https://img.shields.io/badge/Git-10151d?style=for-the-badge&logo=git&logoColor=d5ad62) ![YAML](https://img.shields.io/badge/YAML-10151d?style=for-the-badge&logo=yaml&logoColor=d5ad62)
+### `03` · $ ./deploy.sh --architecture
 
-**Containers & Platform — foundational / hands-on labs**
+```text
+                     CLOUD DELIVERY WORKFLOW
+                     =======================
 
-![Docker](https://img.shields.io/badge/Docker-10151d?style=for-the-badge&logo=docker&logoColor=d5ad62) ![Kubernetes](https://img.shields.io/badge/Kubernetes-10151d?style=for-the-badge&logo=kubernetes&logoColor=d5ad62) ![Linux](https://img.shields.io/badge/Linux-10151d?style=for-the-badge&logo=linux&logoColor=d5ad62) ![Bash](https://img.shields.io/badge/Bash-10151d?style=for-the-badge&logo=gnubash&logoColor=d5ad62) ![Python](https://img.shields.io/badge/Python-10151d?style=for-the-badge&logo=python&logoColor=d5ad62)
+  Developer
+      |
+      v
+  Git / Pull Request
+      |
+      v
+  CI Pipeline -----> Lint + Security + Tests
+      |                         |
+      |                    Review / Gate
+      v                         |
+  Terraform Plan <--------------+
+      |
+      v
+  Approval ---> Terraform Apply
+                       |
+                       v
+                Azure Infrastructure
+                +-------------------+
+                | VNet / NSG / VM   |
+                | Storage / RBAC    |
+                +-------------------+
+                       |
+                       v
+                Monitor + Logs
+```
 
-**Security & Observability**
+<sub>Illustrative infrastructure delivery architecture, not a live deployment status.</sub>
 
-TFLint · tfsec · TruffleHog · Terratest · Azure Monitor · Log Analytics · Trivy (foundational)
+### `04` · $ git log --career
 
-## 03 / Professional journey
-
-**Associate DevOps Engineer — Team Computers Pvt. Ltd.**  
-`NOV 2024 – APR 2026`
+**Associate DevOps Engineer** · Team Computers Pvt. Ltd.  
+`2024-11 → 2026-04`
 
 - Provisioned Azure infrastructure across Dev, QA and Production using Terraform.
-- Built reusable modules and automated plan/apply workflows through Azure DevOps.
-- Worked with Azure Landing Zones, remote state and infrastructure security checks.
-- Received the Best Innovation Award for an automation framework using Terraform, Terratest and Azure DevOps.
+- Built reusable modules and automated plan/apply workflows in Azure DevOps.
+- Worked with Landing Zones, remote state and infrastructure security validation.
+- Best Innovation Award — Terraform, Terratest and Azure DevOps automation framework.
 
-## 04 / Selected work
+### `05` · $ ls ~/projects
 
-| Project | Engineering focus |
-| --- | --- |
-| [AKS Deployment Pipeline](https://github.com/kriish2002/K8s-infra) | Docker · ACR · AKS · Azure Pipelines |
-| [Azure DevSecOps Infrastructure](https://github.com/kriish2002/azure-devsecops-Infras) | Terraform modules · Environment separation |
-| [Azure Infrastructure with Terraform](https://github.com/kriish2002/terraform-azure-production) | Networking · Compute · Storage |
-| [Enterprise Azure Landing Zone](https://github.com/kriish2002/azure-landing-zone-terraform) | Hub-and-spoke · IaC · CI/CD |
-| [Dockerized Flask CI/CD](https://github.com/kriish2002/github-actions-flask) | Docker · Flask · GitHub Actions |
-| [Kubernetes Configuration](https://github.com/kriish2002/kubernetes_configure) | Kubernetes · Ingress · AGIC |
-| [AI Job Agent](https://github.com/kriish2002/AI-Job-Agent) | Python · AI automation |
+| Repository | Purpose |
+| :--- | :--- |
+| [`K8s-infra`](https://github.com/kriish2002/K8s-infra) | AKS deployment pipeline |
+| [`azure-devsecops-Infras`](https://github.com/kriish2002/azure-devsecops-Infras) | Secure reusable Azure modules |
+| [`terraform-azure-production`](https://github.com/kriish2002/terraform-azure-production) | Environment-based Azure infrastructure |
+| [`azure-landing-zone-terraform`](https://github.com/kriish2002/azure-landing-zone-terraform) | Enterprise hub-and-spoke architecture |
+| [`github-actions-flask`](https://github.com/kriish2002/github-actions-flask) | Dockerized Flask CI/CD |
+| [`kubernetes_configure`](https://github.com/kriish2002/kubernetes_configure) | Kubernetes Ingress and AGIC |
+| [`AI-Job-Agent`](https://github.com/kriish2002/AI-Job-Agent) | Python AI automation |
 
-## 05 / Learning lab
+### `06` · $ tail -f learning.log
 
-[Docker Lab](https://github.com/kriish2002/Docker_lab) — container fundamentals, images, networking and deployment practice.
+```text
+[LEARNING] Docker      : images, containers, networking, deployment
+[LEARNING] Kubernetes  : pods, deployments, services, ingress
+[EXPLORING] GitOps     : Argo CD and platform engineering
+```
 
-[Kubernetes Lab](https://github.com/kriish2002/kubernetes_K8S_Lab) — Kubernetes fundamentals, manifests and hands-on orchestration.
+[Docker Lab](https://github.com/kriish2002/Docker_lab) · [Kubernetes Lab](https://github.com/kriish2002/kubernetes_K8S_Lab)
 
-Currently exploring GitOps, Argo CD, platform engineering and cloud-native automation.
-
-## 06 / GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;bg_color=080b10&amp;title_color=d5ad62&amp;icon_color=d5ad62&amp;text_color=f5f1e8&amp;border_color=53452d" alt="GitHub statistics" width="48%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;bg_color=080b10&amp;title_color=d5ad62&amp;text_color=f5f1e8&amp;border_color=53452d" alt="Repository language statistics" width="40%">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=080b10&amp;color=d5ad62&amp;line=d5ad62&amp;point=f5e7c6&amp;area=true&amp;hide_border=true" width="100%" alt="Contribution activity graph">
-
-</div>
-
-## 07 / Education
-
-**B.Tech — Computer Science & Engineering**  
-Dr. A.P.J. Abdul Kalam Technical University · 2020–2024
-
-## 08 / Get in touch
-
-Open to DevOps and Cloud Infrastructure opportunities.
-
-[Explore my portfolio](https://kriish2002.github.io/Portfolio/) · [Connect on LinkedIn](https://www.linkedin.com/in/krishan-k-rawat/)
-
----
+### `07` · $ git activity --graph
 
 <div align="center">
 
-**CLOUD · CODE · RELIABILITY**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=0d1117&amp;color=6ee7a0&amp;line=3fb950&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
 
-<sub>Designed with the warm gold visual identity of my portfolio.</sub>
+<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=6ee7a0&amp;icon_color=6ee7a0" width="48%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=6ee7a0" width="40%" alt="Repository language statistics">
 
 </div>
+
+### `08` · $ cat education.txt
+
+B.Tech — Computer Science & Engineering · Dr. A.P.J. Abdul Kalam Technical University · 2020–2024
+
+### `09` · $ connect --professional
+
+[Portfolio](https://kriish2002.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/krishan-k-rawat/)
+
+```text
+krishna@devops:~$ echo "Automate. Secure. Deploy. Repeat."
+Automate. Secure. Deploy. Repeat.
+krishna@devops:~$ _
+```
