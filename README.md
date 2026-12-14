@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="./assets/samurai.svg" width="100%" alt="Crimson moon samurai — Krishna Rawat, DevOps and Cloud Infrastructure Engineer">
+<img src="./assets/akatsuki.svg" width="100%" alt="Akatsuki inspired crimson moon — Krishna Rawat, DevOps and Cloud Infrastructure Engineer">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-100c12?style=for-the-badge&logo=googlechrome&logoColor=f05b68)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-100c12?style=for-the-badge&logo=linkedin&logoColor=f05b68)](https://www.linkedin.com/in/krishan-k-rawat/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-100c12?style=for-the-badge&logo=googlechrome&logoColor=ed4258)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-100c12?style=for-the-badge&logo=linkedin&logoColor=ed4258)](https://www.linkedin.com/in/krishan-k-rawat/)
 
 </div>
 
-## 壱 · The Way — About Me
+## 01 / Identity — About Me
 
 ```yaml
 engineer:
@@ -22,7 +22,7 @@ engineer:
   learning: [Docker, Kubernetes, GitOps, AWS]
 ```
 
-## 弐 · The Arsenal — Technical Skills
+## 02 / Arsenal — Technical Skills
 
 <div align="center">
 
@@ -39,7 +39,7 @@ engineer:
 | `/observability` | Azure Monitor · Log Analytics |
 | `/labs` | Docker · Kubernetes · AWS · Trivy (foundational) |
 
-## 参 · The Strategy — Cloud Delivery
+## 03 / Strategy — Cloud Delivery
 
 ```text
                      CLOUD DELIVERY WORKFLOW
@@ -73,7 +73,7 @@ engineer:
 
 <sub>Illustrative infrastructure delivery architecture, not a live deployment status.</sub>
 
-## 四 · The Journey — Experience
+## 04 / Chronicle — Experience
 
 **Associate DevOps Engineer** · Team Computers Pvt. Ltd.  
 `2024-11 → 2026-04`
@@ -83,7 +83,7 @@ engineer:
 - Worked with Landing Zones, remote state and infrastructure security validation.
 - Best Innovation Award — Terraform, Terratest and Azure DevOps automation framework.
 
-## 五 · The Missions — Projects
+## 05 / Missions — Projects
 
 | Repository | Purpose |
 | :--- | :--- |
@@ -95,7 +95,7 @@ engineer:
 | [`kubernetes_configure`](https://github.com/kriish2002/kubernetes_configure) | Kubernetes Ingress and AGIC |
 | [`AI-Job-Agent`](https://github.com/kriish2002/AI-Job-Agent) | Python AI automation |
 
-## 六 · The Training Ground — Learning
+## 06 / Training — Learning
 
 ```text
 [LEARNING] Docker      : images, containers, networking, deployment
@@ -105,28 +105,28 @@ engineer:
 
 [Docker Lab](https://github.com/kriish2002/Docker_lab) · [Kubernetes Lab](https://github.com/kriish2002/kubernetes_K8S_Lab)
 
-## 七 · The Chronicle — GitHub Activity
+## 07 / Activity — GitHub Contributions
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=100c12&amp;color=f05b68&amp;line=b52b40&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=100c12&amp;color=ed4258&amp;line=a91f34&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=f05b68&amp;icon_color=f05b68" width="48%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=f05b68" width="40%" alt="Repository language statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ed4258&amp;icon_color=ed4258" width="48%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ed4258" width="40%" alt="Repository language statistics">
 
 </div>
 
-## 八 · The Foundation — Education
+## 08 / Foundation — Education
 
 B.Tech — Computer Science & Engineering · Dr. A.P.J. Abdul Kalam Technical University · 2020–2024
 
-## 九 · The Alliance — Connect
+## 09 / Alliance — Connect
 
 [Portfolio](https://kriish2002.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/krishan-k-rawat/)
 
 <div align="center">
 
-**武士道 · DISCIPLINE / PRECISION / RELIABILITY**
+**暁 · PRECISION / AUTOMATION / RELIABILITY**
 
 *Automate. Secure. Deploy. Repeat.*
 
