@@ -119,12 +119,8 @@ engineer:
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=201e1a&amp;color=a58b5d&amp;line=a58b5d&amp;point=e9dfc8&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
 
-<img src="./assets/six-month-stats.svg" width="48%" alt="GitHub stats for the last six months">
+<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;title_color=a58b5d&amp;icon_color=a58b5d" width="48%" alt="GitHub statistics">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;title_color=a58b5d" width="40%" alt="Repository language statistics">
-
-<img src="./assets/six-month-activity.svg" width="100%" alt="Rolling six-month contribution activity">
-
-<sub>Rolling six-month public activity and stats; repository language breakdown is not date-filtered.</sub>
 
 </div>
 
