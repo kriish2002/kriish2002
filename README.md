@@ -6,6 +6,8 @@
 
 **DevOps & Cloud Infrastructure Engineer**
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=AAAAAA&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=DevOps+Engineer;Azure+Cloud+Infrastructure;Terraform+%7C+CI%2FCD;Docker+%7C+Kubernetes" alt="Animated technical roles">
+
 *Discipline. Automation. Reliability.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=ffffff)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/krishan-k-rawat/)
@@ -46,6 +48,8 @@ engineer:
 | `/labs` | Docker · Kubernetes · AWS · Trivy (foundational) |
 
 ## 03 / Strategy — Cloud Delivery
+
+<img src="./assets/pipeline-motion.svg" width="100%" alt="Animated illustrative CI/CD pipeline">
 
 ```text
                      CLOUD DELIVERY WORKFLOW
