@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="./assets/akatsuki.svg" width="100%" alt="Akatsuki inspired crimson moon — Krishna Rawat, DevOps and Cloud Infrastructure Engineer">
+<img src="./wallpaper.jpeg" width="340" alt="WHY NOT ME — monochrome anime artwork">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-100c12?style=for-the-badge&logo=googlechrome&logoColor=ed4258)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-100c12?style=for-the-badge&logo=linkedin&logoColor=ed4258)](https://www.linkedin.com/in/krishan-k-rawat/)
+# Krishna Rawat
+
+**DevOps & Cloud Infrastructure Engineer**
+
+*Discipline. Automation. Reliability.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=ffffff)](https://kriish2002.github.io/Portfolio/) [![LinkedIn](https://img.shields.io/badge/Connect-000000?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/krishan-k-rawat/)
 
 </div>
 
@@ -109,10 +115,10 @@ engineer:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=100c12&amp;color=ed4258&amp;line=a91f34&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kriish2002&amp;bg_color=000000&amp;color=ffffff&amp;line=888888&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution graph">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ed4258&amp;icon_color=ed4258" width="48%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ed4258" width="40%" alt="Repository language statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=kriish2002&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ffffff&amp;icon_color=ffffff" width="48%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kriish2002&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;title_color=ffffff" width="40%" alt="Repository language statistics">
 
 </div>
 
@@ -126,7 +132,7 @@ B.Tech — Computer Science & Engineering · Dr. A.P.J. Abdul Kalam Technical Un
 
 <div align="center">
 
-**暁 · PRECISION / AUTOMATION / RELIABILITY**
+**WHY NOT ME? · PRECISION / AUTOMATION / RELIABILITY**
 
 *Automate. Secure. Deploy. Repeat.*
 
